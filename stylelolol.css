@@ -203,6 +203,7 @@ a:hover {
   }
   .navbar img {
     height: 20%;
+    max-height: 35px;
     width: auto;
   }
   .navbar nav {
@@ -217,6 +218,7 @@ a:hover {
   }
   .banner img {
     height: 20%;
+    max-height: 50px;
     width: auto;
   }
   .banner h1 {
@@ -225,9 +227,10 @@ a:hover {
   }
   .rh {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); 
-    gap: 5px;
+    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); 
+    gap: 10px;
     justify-items: center;
+    grid-auto-rows: auto;
   }
   .rh2 {
     flex-direction: column;
