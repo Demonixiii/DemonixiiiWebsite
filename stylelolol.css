@@ -231,6 +231,7 @@ a:hover {
     grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); 
     gap: 10px;
     justify-items: center;
+    justify-content: center;
     grid-auto-rows: auto;
   }
   .rh2 {
