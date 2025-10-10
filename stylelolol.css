@@ -227,7 +227,13 @@ a:hover {
     height: 50px;
     width: auto;
   }
-  .rh, .rh2 {
+  .rh {
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .rh2 {
     flex-direction: column;
     align-items: center;
     gap: 10px;
