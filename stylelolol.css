@@ -163,13 +163,6 @@ ul li::before {
 footer p{
     font-size: 17px;
 }
-iframe{
-    display: block;
-    align-items: center;
-    margin: 20px auto;
-    border: 4px solid rgb(224, 0, 0);
-    box-shadow: 0 0 10px rgba(185, 0, 0, 0.897), 0 0 10px rgb(185, 0, 0, 0.897), 0 0 10px rgb(185, 0, 0, 0.897);
-}
 .wedddd{
     text-decoration: underline double rgb(224, 0, 0);
     font-weight: bolder;
@@ -213,6 +206,7 @@ a:hover {
   .navbar img {
     height: 35px;
     width: auto;
+    flex-wrap: nowrap;
   }
   .navbar nav {
     flex-direction: column;
@@ -222,10 +216,15 @@ a:hover {
     flex-direction: column;
     gap: 10px;
     align-items: center;
+    flex-wrap: nowrap;
   }
   .banner img {
-    height: 50px;
+    height: 45px;
     width: auto;
+  }
+  .banner h1 {
+    flex: 1 1 auto;
+    text-align: center;
   }
   .rh {
     flex-direction: column;
@@ -240,12 +239,8 @@ a:hover {
   }
   .rh img,
   .rh2 img {
-    height: 90px;
+    height: 50px;
     width: auto;
-  }
-  iframe {
-    width: 100%;
-    height: 200px;
   }
   h1 {
     font-size: large;
