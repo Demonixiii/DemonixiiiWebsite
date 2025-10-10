@@ -227,12 +227,10 @@ a:hover {
     text-align: center;
   }
   .rh {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); 
-    gap: 10px;
-    justify-items: center;
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    grid-auto-rows: auto;
+    gap: 10px;
   }
   .rh2 {
     flex-direction: column;
@@ -240,9 +238,10 @@ a:hover {
     gap: 10px;
   }
   .rh img{
-    width: 100%;
-    max-width: 100px;
     height: auto;
+    max-height: 100px;
+    width: auto;
+    flex: 0 1 80px;
   }
   .rh2 img {
     width: auto;
