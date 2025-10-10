@@ -204,48 +204,47 @@ a:hover {
   body {
     width: 90%;
     padding: 20px;
-    margin: 20px auto;
   }
-
-  .banner, .navbar, .rh, .rh2 {
+  .navbar {
     flex-direction: column;
     align-items: center;
-    gap: 15px;
+    gap: 10px;
   }
-
-  .banner img, .navbar img, .rh img, .rh2 img {
-    height: auto;
-    width: 80%;
-    max-width: 300px;
+  .navbar img {
+    height: 35px;
+    width: auto;
   }
-
-  h1 {
-    font-size: 26px;
-    padding: 6px;
-  }
-
-  h2, h3 {
-    font-size: 20px;
-  }
-
-  p, li, .likeyeaa, .bolduh, footer p {
-    font-size: 16px;
-    text-align: center;
-  }
-
-  nav {
+  .navbar nav {
     flex-direction: column;
+    gap: 10px;
+  }
+  .banner {
+    flex-direction: column;
+    gap: 10px;
     align-items: center;
   }
-
-  .navbar a {
-    display: block;
-    padding: 8px 12px;
-    font-size: 14px;
+  .banner img {
+    height: 50px;
+    width: auto;
   }
-
+  .rh, .rh2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .rh img,
+  .rh2 img {
+    height: 90px;
+    width: auto;
+  }
   iframe {
     width: 100%;
-    height: auto;
+    height: 200px;
+  }
+  h1 {
+    font-size: large;
+  }
+  p {
+    font-size: small;
   }
 }
