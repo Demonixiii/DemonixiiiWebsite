@@ -133,7 +133,7 @@ ul li::before {
     font-weight: bold;
     text-align: center;
     color: rgb(224, 0, 0);
-    font-size: larger;
+    font-size: large;
 }
 .navbar {
     display: flex;
@@ -145,6 +145,7 @@ ul li::before {
 }
 .mvid{
     text-align: center;
+    display: block;
 }
 .navbar nav {
     display: flex;
